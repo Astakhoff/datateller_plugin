@@ -1,6 +1,6 @@
 # DataTeller plugin
 
-Package version: **0.2.7**.
+Package version: **0.2.8**.
 
 DataTeller connects your data catalog, metrics, reports, access and BigQuery,
 ClickHouse and AWS analytics monitoring through one MCP entry: `https://app.datateller.ai/mcp`.
