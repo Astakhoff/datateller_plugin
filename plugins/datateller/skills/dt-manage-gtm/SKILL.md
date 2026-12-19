@@ -25,14 +25,12 @@ variables, workspaces or container versions of a Google Tag Manager container in
 1. **Name the context.** Agree with the user on the DataTeller project and the GTM container
    before any call; work only with containers selected for that project.
 2. **Read the method first.** Call `gtm_guide` (group `gtm.start`, visible from the start)
-   and follow it. The method lives on the DataTeller server and is maintained there; this
-   skill only points to it.
-3. **Enable rare groups only for the task.** `gtm_guide(topic="groups")` says which groups
-   are visible from the start. Enable any other group the task needs with
-   `datateller_enable_groups` at the start, and hide it with `datateller_disable_groups`
-   when the task is done.
+   and follow it. The method lives on the DataTeller server; this skill only points to it.
+3. **Enable other groups only for the task.** See `gtm_guide(topic="groups")`; enable a hidden
+   group with `datateller_enable_groups`, then restore only what you changed
+   (`datateller_disable_groups`).
 4. **Re-read before every new task.** Before each new task that changes GTM, request the
-   method again instead of relying on a copy read earlier in the chat. The method reports
+   method again instead of relying on an earlier copy. The method reports
    its `methodology_version`; a plan made under an older version is stale: make a new plan.
 
 Rules that do not depend on the method version:
@@ -41,5 +39,7 @@ Rules that do not depend on the method version:
   to get around the confirmation the tool itself asks for.
 - Publish only the way `gtm_guide(topic="publish_and_rollback")` names, as plan first and
   then the user's confirmation in the chat; never work around it.
-- If a write answers `write_not_enabled`, that change is off for this project: tell the user
-  and do not make it with a tool the method does not name for it.
+- `write_not_enabled` from `gtm_release_plan`/`gtm_release` is not a publishing ban: use
+  `gtm_versions_publish`; enable `gtm.versions_admin` if `datateller_list_groups(module="gtm")` hides it.
+- Other `write_not_enabled`: the change is off here; tell the user and do not
+  make it with a tool the method does not name for it.

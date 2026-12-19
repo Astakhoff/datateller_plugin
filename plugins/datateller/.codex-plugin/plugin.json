@@ -1,6 +1,6 @@
 {
   "name": "datateller",
-  "version": "0.2.8",
+  "version": "0.2.9",
   "description": "DataTeller: one connection to your data workspace — catalog, reports and dashboards, metrics, access and monitoring for BigQuery, ClickHouse and AWS analytics.",
   "author": {
     "name": "DataTeller",
@@ -27,7 +27,7 @@
     "capabilities": ["Read", "Write"],
     "websiteURL": "https://datateller.ai",
     "privacyPolicyURL": "https://datateller.ai/privacy",
-    "brandColor": "#5C92FF",
+    "brandColor": "#1C1815",
     "composerIcon": "./assets/logo.svg",
     "logo": "./assets/logo.svg",
     "screenshots": []

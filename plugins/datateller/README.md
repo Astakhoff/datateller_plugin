@@ -1,13 +1,16 @@
 # DataTeller plugin
 
-Package version: **0.2.8**.
+Package version: **0.2.9**.
 
-DataTeller connects your data catalog, metrics, reports, access and BigQuery,
-ClickHouse and AWS analytics monitoring through one MCP entry: `https://app.datateller.ai/mcp`.
+DataTeller connects your data catalog, metrics, reports, access, Google Tag Manager
+and monitoring for BigQuery, ClickHouse and AWS analytics through one MCP entry at
+`https://app.datateller.ai/mcp`.
 
 | Surface | Connection and methodology |
 |---|---|
 | Claude Code / Codex desktop | Local public package and OAuth; `claude` / `codex` section |
+| Cowork | Install from the marketplace in Cowork and connect through OAuth. See `claude`. |
+| Claude Desktop Chat | Use the `claude` section. Local hooks do not run in Chat. |
 | Claude.ai, desktop or mobile browser | Remote MCP and OAuth; `claude` section, without local hooks |
 | ChatGPT, desktop or mobile browser | Custom MCP through ChatGPT's interface and OAuth; `chatgpt` section |
 
@@ -15,11 +18,12 @@ Availability depends on client capabilities and account policy. After connection
 single `datateller_plugin_setup_guide` provides current steps and readiness boundaries.
 Advertised UI support does not prove form display; verify each surface separately.
 
-## In-application setup
+## Local package setup
 
 Install DataTeller from the public source `Astakhoff/datateller_plugin` using your local
-client's native controls. On the installed plugin card, choose **Connect**, personally
-complete OAuth, and run `dt-setup` (the offered Setup in Codex). The skill reads the single
+client's native controls. Choose **Connect** if offered on the installed plugin card,
+or use the client's own sign-in action. Complete OAuth personally, select projects
+and run `dt-setup` (the offered Setup in Codex). The skill reads the single
 system methodology `datateller_plugin_setup_guide`: `common`, then only the selected
 `claude`, `codex` or `chatgpt` section.
 
@@ -36,7 +40,7 @@ Client version is only a prerequisite. Verify form support and personal hook tru
 the current server methodology. A newer version alone does not establish rating readiness.
 
 For rating and data-recording documentation, ask the assistant to read `plugin.feedback-hooks`
-in DataTeller Help through `https://app.datateller.ai/help-mcp`.
+in DataTeller Help on the shared connection.
 
 ## Direct MCP connection
 
@@ -56,7 +60,7 @@ and does not promise another client's capabilities to an unknown client.
 | `assets/logo.svg` | Official DataTeller brand mark |
 
 The package contains no executable code, secrets or customer data. Business methodologies and hook
-instructions live on the server; connection recovery instructions are available locally before OAuth. Access can be revoked in the website's MCP section.
+instructions live on the server; connection recovery instructions are available locally before OAuth. Revoke access in DataTeller Settings > Plugin.
 Claude and Codex manifest versions are updated together. A changed hook definition may
 require another personal review in the client.
 
