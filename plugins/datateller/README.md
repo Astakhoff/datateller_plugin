@@ -1,6 +1,6 @@
 # DataTeller plugin
 
-Package version: **0.2.9**.
+Package version: **0.2.10**.
 
 DataTeller connects your data catalog, metrics, reports, access, Google Tag Manager
 and monitoring for BigQuery, ClickHouse and AWS analytics through one MCP entry at
@@ -20,12 +20,20 @@ Advertised UI support does not prove form display; verify each surface separatel
 
 ## Local package setup
 
-Install DataTeller from the public source `Astakhoff/datateller_plugin` using your local
-client's native controls. Choose **Connect** if offered on the installed plugin card,
-or use the client's own sign-in action. Complete OAuth personally, select projects
-and run `dt-setup` (the offered Setup in Codex). The skill reads the single
-system methodology `datateller_plugin_setup_guide`: `common`, then only the selected
-`claude`, `codex` or `chatgpt` section.
+For a first install, open the [GitHub installation guide](https://github.com/Astakhoff/datateller_plugin).
+It includes a request you can paste into Codex desktop or Claude Code before the
+skill is available. Add the repository as a plugin source if needed, then install
+`datateller@datateller` from that source. If already installed, check that it is enabled.
+In claude.ai, Claude Desktop Chat or Cowork, add the same repository through
+**Customize > Plugins > Add > Add marketplace**; the plugin is saved to your account,
+so do not install it again in Claude Code signed in to that account.
+
+Choose **Connect** if offered on the installed plugin card or use the client's own
+sign-in action. Complete OAuth personally and select projects. In a new chat, use
+**Setup** or ask Codex to run `dt-setup`. In Claude Code, select
+`/datateller:dt-setup` when available. Continue an active setup from the next
+unverified step. The skill reads `datateller_plugin_setup_guide` on this connection,
+first `common`, then only the selected `claude`, `codex` or `chatgpt` section.
 
 The methodology is maintained in DataTeller Agent Skills -> core -> plugin_setup.
 It distinguishes clients, capabilities and verified readiness. It is unavailable before

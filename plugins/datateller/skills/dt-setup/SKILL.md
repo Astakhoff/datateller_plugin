@@ -1,11 +1,22 @@
 ---
 name: dt-setup
-description: DataTeller plugin installation, updates and setup for Claude, Codex or ChatGPT; connect an account and verify readiness using the current system methodology.
+description: DataTeller plugin setup, installation from a GitHub link, updates and sign-in recovery for Codex and Claude Code. Also use for DataTeller connection checks in Claude and ChatGPT.
 ---
 
 # DataTeller: setup
 
-## Connection first
+## Target first
+
+Honor the requested client and profile. If unclear, ask once. This skill runs after installation.
+For first install in another Codex desktop or Claude Code client, share the README at
+https://github.com/Astakhoff/datateller_plugin and use that client's plugin manager.
+Verify the source. Stop on a mismatch or policy block. Reuse an existing install.
+The user approves installing datateller@datateller and decides whether to trust hooks.
+Never require a login here or claim verification here for a different target.
+
+## Installed plugin
+
+Check only this plugin's status and tools. Never use a separate MCP even to read the guide.
 
 Before OAuth, on confirmed missing authorization or `reauthenticationRequired`, immediately say in the user's language:
 "Connect DataTeller through its installed plugin card to continue; if connected before, sign in again."
@@ -23,5 +34,5 @@ The user signs in personally. The methodology is unavailable until connected; do
 After OAuth, read `datateller_plugin_setup_guide(section="common")`.
 Follow its routing rules to identify the user's target client, then read only one section
 of the same tool: `section="claude"`, `section="codex"` or `section="chatgpt"`.
-Follow the current returned methodology. Do not replace it with local instructions or
-guess an unknown client. Do not declare readiness without verification.
+Follow the returned guide. Skip completed steps. Never guess a client.
+Do not declare readiness without verification.
